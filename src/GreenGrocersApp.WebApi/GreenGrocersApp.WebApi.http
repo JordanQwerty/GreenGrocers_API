@@ -1,6 +1,2 @@
 @GreenGrocersApp.WebApi_HostAddress = http://localhost:5198
 
-GET {{GreenGrocersApp.WebApi_HostAddress}}/weatherforecast/
-Accept: application/json
-
-###
