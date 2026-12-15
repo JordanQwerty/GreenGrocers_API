@@ -8,6 +8,11 @@ var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddControllers();
 // Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
 builder.Services.AddOpenApi();
+// vue frontend domain
+builder.Services.AddCors(o => o.AddDefaultPolicy(p => p
+    .WithOrigins("http://localhost:5173", "https://stggce6ctyn55iqpq.z1.web.core.windows.net")
+    .AllowAnyHeader()
+    .AllowAnyMethod()));
 builder.Services.AddDbContext<GroceryDbContext>(o => o
     .UseSqlServer(builder.Configuration.GetConnectionString("GroceryDb"))
     .UseSeeding((ctx, _) => DbSeeder.Seed((GroceryDbContext)ctx))
@@ -34,6 +39,8 @@ if (app.Environment.IsDevelopment())
 }
 
 app.UseHttpsRedirection();
+
+app.UseCors();
 
 app.UseAuthorization();
 
