@@ -1,3 +1,7 @@
 <Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/tests/">
+    <Project Path="tests/GreenGrocersApp.Tests/GreenGrocersApp.Tests.csproj" />
+  </Folder>
   <Project Path="src/GreenGrocersApp.WebApi/GreenGrocersApp.WebApi.csproj" />
 </Solution>
