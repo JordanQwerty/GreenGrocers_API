@@ -19,6 +19,10 @@
     </ItemGroup>
 
     <ItemGroup>
+        <ProjectReference Include="..\GreenGrocersApp.Alternatives\GreenGrocersApp.Alternatives.csproj" />
+    </ItemGroup>
+
+    <ItemGroup>
         <!-- Copy the seed JSON next to the built app so the seeder can find it locally and on Azure -->
         <Content Update="Data\Seed\*.json" CopyToOutputDirectory="PreserveNewest" />
     </ItemGroup>

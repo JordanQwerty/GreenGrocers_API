@@ -20,6 +20,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\..\src\GreenGrocersApp.WebApi\GreenGrocersApp.WebApi.csproj" />
+    <ProjectReference Include="..\..\src\GreenGrocersApp.Alternatives\GreenGrocersApp.Alternatives.csproj" />
   </ItemGroup>
 
 </Project>
